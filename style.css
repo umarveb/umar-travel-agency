@@ -14,7 +14,10 @@ margin: 0;
     
     
 }
-hr{
+.no p{
+    margin-top: -8px;
+}
+.links hr{
     display: none;
 
 }
@@ -60,7 +63,7 @@ nav{
     flex-basis: 100px;
     background-color:white;
     margin: 3px;
-    width: 27px;
+    width: 25px;
 }
 section
 
@@ -100,7 +103,7 @@ section
 .cont{
     padding: 20px;
     margin: 70px;
-    
+  
     
 
  
@@ -110,7 +113,7 @@ p{
     font-size:larger;
 }
 .btn{
-margin: 8px;
+
     
 
 }
@@ -125,16 +128,17 @@ margin: 8px;
     text-align: center;
     
 }
+.cont h1{
+       
+}
 
 .destination{
     display:grid;
     
-    grid-template-columns: repeat(3,1fr);
+    grid-template-columns: repeat(3,350px);
     justify-content: center;
-    
-    
-    gap:2rem;
-     margin-left: 20px; 
+    gap: 2rem;
+     
 
 }
 .head{
@@ -154,16 +158,14 @@ h1
     
 
 }
-h2{
-    
-    font-weight: 700;
-}
+
 
 .feature1 {
 background-color:white;
 width: 360px;
 border-radius: 20px;
 box-shadow: rgb(116, 114, 114) 1px 1px 2px 1px;
+
 
 
 
@@ -182,13 +184,14 @@ box-shadow: rgb(116, 114, 114) 1px 1px 2px 1px;
 
  .p {
  color: gray;
- font-size: medium;
+ 
+ 
   }  
     
 
 
 .no{
-    padding: 8px;
+    padding:14px;
     text-align: center;
     
 }
@@ -230,7 +233,7 @@ a{
     color: white;
     font-weight: 400;
         background-color:rgb(115, 34, 189);
-    
+    border-top: 1px solid white;
     
 }
 .para{
@@ -259,9 +262,10 @@ a{
         
      }
      
-hr{
+.links hr{
     display: block;
     width: 310px;
+    
      
      
 
@@ -282,7 +286,11 @@ hr{
        
 
 }
+.about1{
+    width: 320px;
+}
 
+/* 
 .destination{
     display: flex;
     flex-direction: column;
@@ -292,11 +300,21 @@ align-items: center;
 justify-content: center;
 
     
+} */
+ 
+.destination{
+    display:grid;
+    
+    grid-template-columns: repeat(1,310px);
+    justify-content: center;
+    gap: 2rem;
+     
+
 }
 .about{
     flex-direction: column;
     
-
+margin-top: -1px;
 }
 .img1{
     width: 350px;
@@ -306,8 +324,8 @@ justify-content: center;
 .cont{
     padding: none;
     margin: none;
-    
-    width: 315px;
+    align-items: center;
+    width:320px;
 }
 .para{
     margin:20px;
@@ -335,14 +353,19 @@ justify-content: center;
 }
 
 
-
+.img1{
+    width: 320px;
+}
 
 .img{
-    width: 337px;
+    width: 310px;
 }
 .feature1{
-    width: 337px;
+    width: 310px;
     
+}
+section{
+    height: 640px;
 }
 
 }

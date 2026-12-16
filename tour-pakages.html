@@ -74,7 +74,7 @@ nav{
     flex-basis: 100px;
     background-color: white;
     margin: 3px;
-    width: 27px;
+    width: 25px;
 
     
 }
@@ -111,10 +111,10 @@ h1
 .destination{
     display:grid;
     
-    grid-template-columns: repeat(3,1fr);
+    grid-template-columns: repeat(3,350px);
+    gap:1.9rem;
+    justify-content: center;
     margin-bottom: 30px;
-    gap:2rem;
-    margin-left: 20px;
 
 }
 
@@ -134,7 +134,7 @@ h1
     color: white;
     font-weight: 400;
         background-color:rgb(115, 34, 189);
-    
+       border-top: 1px solid white;
     
 }
 
@@ -154,10 +154,22 @@ h2{
 }
 
 .no{
-    padding: 8px;
+    padding: 9px;
     text-align: center;
     
 }
+.no .p{
+    margin-top: -5px;
+}
+.no p{
+    margin-top: -14px;
+}
+
+      .h2{
+        color:orangered;
+        margin: 0;
+        margin-top: -17px;
+      }
 
 .img{
     border-radius: 20px 20px 0px 0px;
@@ -197,8 +209,7 @@ margin:10px;
      
 hr{
     display: block;
-    
-     width:310px;
+    width: 310px;
 
 }
 .links a{
@@ -215,15 +226,24 @@ hr{
     width: 300px;
     
 }
-
+/* 
 .destination{
     display: flex;
     flex-direction: column;
     margin-left: 0;
     
+} */
+
+
+.destination{
+    display:grid;
+    
+    grid-template-columns: repeat(1,310px);
+    justify-content: center;
+    gap: 2rem;
+     
+
 }
-
-
 .no{
     padding: 20px;
     text-align: center;
@@ -236,10 +256,10 @@ hr{
 
 
 .img{
-    width: 337px;
+    width: 310px;
 }
 .feature1{
-    width: 337px;
+    width: 310px;
 }
 
 .destination{
@@ -259,7 +279,7 @@ justify-content: center;
 <div class="logo" style="display: flex; justify-content: center;
 align-items: center;
 font-weight: 700;  ">
-     <img src="image.png" alt="UT" height="70px" width="80px">  <h1  style="margin: 10px ; color: white; font-size: 25px;">Umar  Travel</h1>
+     <img src="image.png" alt="UT" height="70px" width="80px">  <h1  style="margin: 10px ; color: white; font-size: 25px;">UMAR TRAVEL</h1>
         
 </div>
 <div class="humberger">
@@ -294,14 +314,14 @@ font-weight: 700;  ">
     <img src="maree1.jpeg" alt="" width="360px" height="250px" class="img" >
     </div>
     <div class="no">
-  
-  <h2 style="margin: 10px;">Murree Weekend</h2>
+
+  <h2 style="margin: 0px;">Murree Weekend</h2>
   <p class="p">2 Days / 1 Night · from Islamabad · </p>
   <p class="">Mall road and Partriata chairlift.</p>
-<h2 style="margin: 10px; color: orangered;">PKR 12000</h2>
+<h2 class="h2">PKR 12000</h2>
 <p class="p">13 seat left</p>
 
-   <div class="btn"> <p>View details</p> <a href="contact.html" style="text-decoration:none; color: white; background-color: blueviolet; padding: 18px 32px; font-weight: 800; border-radius: 12px;">Book Now</a></div>
+   <div class="btn"> <p>View details</p> <a href="contact.html" style="text-decoration:none; color: white; background-color: blueviolet; padding: 13px 32px; font-weight: 800; border-radius: 12px;">Book Now</a></div>
 
 
   </div>
@@ -314,13 +334,13 @@ font-weight: 700;  ">
     </div>
     <div class="no">
   
-  <h2 style="margin: 10px;">Naran Kaghan Escap</h2>
+  <h2 style="margin: 0px;">Naran Kaghan Escap</h2>
   <p class="p">3 Days / 2 Nights · from Lahore · </p>
   <p class="">Saif-ul-Malook and Babusar Top.</p>
-<h2 style="margin: 10px; color: orangered;">PKR 22000</h2>
+<h2 class="h2">PKR 22000</h2>
 <p class="p"> 26 seat left</p>
 
-   <div class="btn"> <p>View details</p> <a href="contact.html" style="text-decoration:none; color: white; background-color: blueviolet; padding: 18px 32px; font-weight: 800; border-radius: 12px;">Book Now</a></div>
+   <div class="btn"> <p>View details</p> <a href="contact.html" style="text-decoration:none; color: white; background-color: blueviolet; padding: 13px 32px; font-weight: 800; border-radius: 12px;">Book Now</a></div>
 
 
   </div>
@@ -333,15 +353,15 @@ font-weight: 700;  ">
     </div>
     <div class="no">
   
-  <h2 style="margin: 10px;">Sawat valleys Retrate</h2>
+  <h2 style="margin: 0px;">Sawat valleys Retrate</h2>
   <p class="p">4 Days / 3 Nights · from Islamabad · 
 
 </p>
   <p class="">Malam Jabba, Kalam and Mahodand.</p>
-<h2 style="margin: 10px; color: orangered;">PKR 26000</h2>
+<h2 class="h2">PKR 26000</h2>
 <p class="p">15 seat left</p>
 
-   <div class="btn"> <p>View details</p> <a href="contact.html" style="text-decoration:none; color: white; background-color: blueviolet; padding: 18px 32px; font-weight: 800; border-radius: 12px;">Book Now</a></div>
+   <div class="btn"> <p>View details</p> <a href="contact.html" style="text-decoration:none; color: white; background-color: blueviolet; padding: 13px 32px; font-weight: 800; border-radius: 12px;">Book Now</a></div>
 
 
   </div>
@@ -354,15 +374,15 @@ font-weight: 700;  ">
     </div>
     <div class="no">
   
-  <h2 style="margin: 10px;">Hunza valleys Tour</h2>
+  <h2 style="margin: 0px;">Hunza valleys Tour</h2>
   <p class="p">5 Days / 4 Nights · from Islamabad</p>
   <p class="">Karakoram views, Attabad Lake.
 
 </p>
-<h2 style="margin: 10px; color: orangered; ">PKR 35000</h2>
+<h2class="h2">PKR 35000</h2>
 <p class="p">20 seat left</p>
 
-   <div class="btn"> <p>View details</p> <a href="contact.html" style="text-decoration:none; color: white; background-color: blueviolet; padding: 18px 32px; font-weight: 800; border-radius: 12px;">Book Now</a></div>
+   <div class="btn"> <p>View details</p> <a href="contact.html" style="text-decoration:none; color: white; background-color: blueviolet; padding: 13px 32px; font-weight: 800; border-radius: 12px;">Book Now</a></div>
 
 
   </div>
@@ -375,13 +395,13 @@ font-weight: 700;  ">
     </div>
     <div class="no">
   
-  <h2 style="margin: 10px;">Kashmir Nelum Tour</h2>
+  <h2 style="margin: 0px;">Kashmir Nelum Tour</h2>
   <p class="p">5 Days / 4 Nights · from Islamabad</p>
   <p class="">Muzaffarabad, Neelum Valley and Arang</p>
-<h2 style="margin: 10px; color: orangered;">PKR 32000</h2>
+<h2 class="h2">PKR 32000</h2>
 <p class="p"> 6 seat left</p>
 
-   <div class="btn"> <p>View details</p>  <a href="contact.html" style="text-decoration:none; color: white; background-color: blueviolet; padding: 18px 32px; font-weight: 800; border-radius: 12px;">Book Now</a></div>
+   <div class="btn"> <p>View details</p>  <a href="contact.html" style="text-decoration:none; color: white; background-color: blueviolet; padding: 13px 32px; font-weight: 800; border-radius: 12px;">Book Now</a></div>
 
 
   </div>
@@ -394,13 +414,13 @@ font-weight: 700;  ">
     </div>
     <div class="no">
   
-  <h2 style="margin: 10px;">Sakardu Tour</h2>
+  <h2 style="margin: 0px;">Sakardu Tour</h2>
   <p class="p">5 Days / 4 Nights · from Islamabad</p>
   <p class="">Mall road and Partriata chairlift.</p>
-<h2 style="margin: 10px; color: orangered;">PKR 12000</h2>
+<h2 class="h2">PKR 12000</h2>
 <p class="p">13 seat left</p>
 
-   <div class="btn"> <p>View details</p> <a href="contact.html" style="text-decoration:none; color: white; background-color: blueviolet; padding: 18px 32px; font-weight: 800; border-radius: 12px;">Book Now</a></div>
+   <div class="btn"> <p>View details</p> <a href="contact.html" style="text-decoration:none; color: white; background-color: blueviolet; padding: 13px 32px; font-weight: 800; border-radius: 12px;">Book Now</a></div>
 
 
   </div>
@@ -434,9 +454,9 @@ font-weight: 700;  ">
       
 <h2>Contact Us</h2>
 
-   <p> Whatsapp: 03190510233</p>
+   <p> Whatsapp: 03487335993</p>
 
-   <p> Call : 03190510233</p>
+   <p> Call : 03487335993</p>
 
         </div>
         
